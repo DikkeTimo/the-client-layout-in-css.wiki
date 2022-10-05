@@ -125,5 +125,97 @@ Deze zag er wat moeilijker uit, maar ging makkelijk doormiddel element breder te
 
 ***
 
+
+# Advanced
+
+Bij deze had ik veel meer moeite om voor elkaar te krijgen, door veel googelen kwam er achter veel dingen.
+
 # Advanced 1:
+
+
+
+
+`        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;`
+
+
+***
+
+# Advanced 2:
+
+
+
+`        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr;`
+
+
+***
+
+# Advanced 3:
+
+
+
+`        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;`
+
+
+***
+
+# Advanced 4:
+
+
+
+`        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;`
+
+
+***
+
+# Advanced 5:
+
+
+
+
+`        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;`
+
+
+***
+
+# Advanced 6:
+
+
+
+`        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;`
+
+
+***
+
+# Advanced 7:
+
+
+`        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;`
+
+
+***
+
+
+# Advanced 8:
+
+
+
+`        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;`
+
+
+***
+
+
+# Advanced 9:
+
+
+`        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;`
 
