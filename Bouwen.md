@@ -1,4 +1,4 @@
-# Bouwen
+# Basics
 
 In het begin had ik erg veel moeite met het bepalen hoeveel kolommen en rijen ik nodig had, toen ik dit door had gingen de basics super snel!
 
