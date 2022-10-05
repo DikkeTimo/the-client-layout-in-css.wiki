@@ -128,25 +128,44 @@ Deze zag er wat moeilijker uit, maar ging makkelijk doormiddel element breder te
 
 # Advanced
 
-Bij deze had ik veel meer moeite om voor elkaar te krijgen, door veel googelen kwam er achter veel dingen.
+Bij deze had ik veel meer moeite om voor elkaar te krijgen, door veel googelen kwam er achter veel dingen. Ook door het vragen bij mede studenten ben ik meer weten te komen. 
+
+
+Hier was het veel meer spelen met kolommen en rows omdat je ook elementen over elkaar moest heen laten lopen. Ook het roteren van elementen was wel wat uitzoek werk.  
 
 # Advanced 1:
 
+Deze was te doen omdat ik met de 'punt' de ruimte kon opvullen die over was aan de andere kant.
 
 
 
 `        grid-template-columns: 1fr 1fr 1fr;
         grid-template-rows: 1fr 1fr 1fr 1fr;`
 
+Hier een voorbeeld:
+
+`". header header"`
+
 
 ***
 
 # Advanced 2:
 
+Hier kwam ik eerst niet uit, door hulp van Sanne kwam ik erachter om deze te kruisen twee dezelfde grid-area's moest gebruiken. Anders zouden ze niet in het midden kruisen van elkaar.
 
 
 `        grid-template-columns: 1fr;
         grid-template-rows: 1fr 1fr 1fr 1fr 1fr;`
+
+`      header {
+        grid-area: header;
+        transform: rotate(25deg);
+      }
+
+      nav {
+        grid-area: header;
+        transform: rotate(-25deg);
+      }`
 
 
 ***
