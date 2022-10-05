@@ -2,7 +2,7 @@
 
 In het begin had ik erg veel moeite met het bepalen hoeveel kolommen en rijen ik nodig had, toen ik dit door had gingen de basics super snel!
 
-Alles basics heb ik gemaakt doormiddel van grid:
+Alle basics heb ik gemaakt doormiddel van grid:
 
  `body {
          display: grid;
@@ -26,35 +26,98 @@ Door de schetsen wist ik hoeveel kolommen en rijen ik nodig had waardoor het sup
 
 ***
 
-Basic 1: 
+# Basic 1: 
 
-`      body {
-        display: grid;
+`
         grid-template-columns: 1fr 1fr 1fr 1fr;
         grid-template-rows: 1fr 5fr 1fr;
-        grid-template-areas:
-          "header header header header"
-          "nav main main main"
-          "footer footer footer footer";
-        gap: 10px;
-      }`
+      `
 
 Door 4 kolommen te hebben en 3 rijen kun je er een wat breder maken dan de ander zoals 5fr.
 
-Basic 2:
+***
 
-`      body {
-        margin: 0 auto;
-        max-width: 20em;
-        display: grid;
+
+# Basic 2:
+
+Hier had ik een kolom nodig, omdat alles even breed is. Met 4 rows kan je hoogte individueel aanpassen.
+
+`
         grid-template-columns: 1fr;
         grid-template-rows: 1.5fr 0.5fr 5fr 1fr;
-        grid-template-areas:
-          "header"
-          "nav"
-          "main"
-          "footer";
-        gap: 5px;
       }`
 
+***
 
+# Basic 3: 
+
+Twee kolommen nodig voor onderste twee. Ziet er uit als volgt 
+
+`        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 0.3fr 0.2fr;`
+
+
+***
+
+
+# Basic 4:
+
+Met twee rows en twee kolommen te gebruiken kon je deze 2 elementen breder maken.
+
+`        grid-template-columns: 6fr 1fr;
+        grid-template-rows: 1fr 1fr;
+`
+
+***
+
+
+# Basic 5:
+
+Twee kolommen en drie rows, twee minder minder breed.
+
+`        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 0.3fr 1fr 0.2fr;
+`
+
+
+***
+
+# Basic 6:
+
+Drie kolommen en twee rows, deze minder heb ik minder hoog gemaakt.
+
+`        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 0.3fr 1fr;
+`
+
+
+***
+
+# Basic 7:
+
+Twee kolommen en drie rows, en zorgen dat de rechterkant breder wordt.
+
+`
+        grid-template-columns: 0.4fr 1fr;
+        grid-template-rows: 1fr 5fr 1fr;
+`
+
+***
+
+# Basic 8:
+
+Hier moesten we de drie elementen naast elkaar zetten, daarom drie rows.
+
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 0.4fr 1fr;`
+`
+
+
+***
+
+# Basic 9:
+
+Deze zag er heel moeilijk uit, maar ging makkelijk doormiddel element breder te maken.
+
+`        grid-template-columns: 1fr 3fr;
+        grid-template-rows: 1fr 3fr 1fr;`
