@@ -121,3 +121,9 @@ Deze zag er wat moeilijker uit, maar ging makkelijk doormiddel element breder te
 
 `        grid-template-columns: 1fr 3fr;
         grid-template-rows: 1fr 3fr 1fr;`
+
+
+***
+
+# Advanced 1:
+
