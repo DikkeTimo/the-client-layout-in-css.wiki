@@ -12,7 +12,8 @@ Dit zijn eerste negen basics:
 
 Dit zijn de laatste 9 advanced:
 
-Coming
+<img src="https://user-images.githubusercontent.com/62908209/194052143-47214547-2f84-4270-bc9d-082018f47f23.jpeg">
+
 
 
 
