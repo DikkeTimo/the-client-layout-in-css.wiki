@@ -117,7 +117,7 @@ Hier moesten we de drie elementen naast elkaar zetten, daarom drie rows.
 
 # Basic 9:
 
-Deze zag er heel moeilijk uit, maar ging makkelijk doormiddel element breder te maken.
+Deze zag er wat moeilijker uit, maar ging makkelijk doormiddel element breder te maken.
 
 `        grid-template-columns: 1fr 3fr;
         grid-template-rows: 1fr 3fr 1fr;`
