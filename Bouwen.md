@@ -155,55 +155,71 @@ Hier kwam ik eerst niet uit, door hulp van Sanne kwam ik erachter om deze te kru
 
 
 `        grid-template-columns: 1fr;
-        grid-template-rows: 1fr 1fr 1fr 1fr 1fr;`
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+`
 
-`      header {
+`     header {
         grid-area: header;
         transform: rotate(25deg);
       }
-
-      nav {
+`
+`      nav {
         grid-area: header;
         transform: rotate(-25deg);
-      }`
-
+      }
+`
 
 ***
 
 # Advanced 3:
+
+Hier ging ik werken met een z-index omdat drie elementen over een element moest lopen. Het is niet helemaal gelukt maar wel bijna.
 
 
 
 `        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
         grid-template-rows: 1fr 1fr 1fr;`
 
+`
+        grid-column: 1/3;
+        grid-row: 1/3;
+        z-index: 1;
+`
 
 ***
 
 # Advanced 4:
 
+Bij deze kwam ik er niet uit, ik gebruikte transform: skewy om een schuine kant te maken maar kon niet een kant recht maken.
 
 
 `        grid-template-columns: 1fr 1fr;
         grid-template-rows: 1fr 1fr;`
+
+` transform: skewy(-10deg);
+`
 
 
 ***
 
 # Advanced 5:
 
-
+Hier was het veel spelen met kolommen, rows en z-index, alles moest elkaar overlappen. Zoals je kunt heb ik veel kolommen en rows gebruikt om het werkend te krijgen.
 
 
 `        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
         grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;`
+
+`        grid-column: 6/9;
+        grid-row: 1/4;
+        z-index: 10;`
 
 
 ***
 
 # Advanced 6:
 
-
+Deze was niet super moeilijk maar wel teveel kolommen gebruikt denk ik.
 
 `        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
         grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;`
@@ -213,9 +229,14 @@ Hier kwam ik eerst niet uit, door hulp van Sanne kwam ik erachter om deze te kru
 
 # Advanced 7:
 
+Deze vond ik erg lastig, ik kon niet alles goed plaatsen dus ook niet helemaal gelukt.
+
 
 `        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
         grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;`
+
+`        z-index: 5;
+        transform: rotate(45deg);`
 
 
 ***
@@ -223,6 +244,7 @@ Hier kwam ik eerst niet uit, door hulp van Sanne kwam ik erachter om deze te kru
 
 # Advanced 8:
 
+Deze vond ik ook moeilijk, ik kreeg het niet voor mekaar om een twee elementen het beeld uit te krijgen.
 
 
 `        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
@@ -234,7 +256,11 @@ Hier kwam ik eerst niet uit, door hulp van Sanne kwam ik erachter om deze te kru
 
 # Advanced 9:
 
+Deze ging wel redelijk goed, met border-radius van 50% kreeg ik mooie rondjes.
+
 
 `        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
         grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;`
+
+`        border-radius: 50%;`
 
